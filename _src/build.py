@@ -105,7 +105,7 @@ def img(name, alt, eager=False, cls=""):
             f'sizes="(max-width:860px) 100vw, 55vw" alt="{alt}"{" loading=lazy" if not eager else " fetchpriority=high"}{cls}>')
 
 
-SAN_SVG = '<img src="/assets/img/mini-sanimatic.svg" alt="Illustration du Mini Sanimatic : camion compact, cuve en polyéthylène et bac retourné au-dessus des têtes de lavage" width="800" height="500"{}>'
+SAN_IMG = '<img src="/assets/img/mini-sanimatic-studio.webp" alt="Mini Sanimatic : camion compact, lève-conteneurs à l’arrière soulevant deux bacs roulants" width="800" height="600"{}>'
 
 # ---------------------------------------------------------------- accueil
 HOME = f"""
@@ -123,7 +123,7 @@ HOME = f"""
 <div class="head"><h2>Trois machines, un même interlocuteur en France.</h2><p>Chaque machine est fabriquée par Cristanini en Italie. Je vous accompagne de l'étude de votre site jusqu'à la mise en service.</p></div>
 <div class="prods">
 <a class="prod" href="/chassis-clean/"><div class="im">{img('chassis-clean-routier-hero-v3','Lavage automatique sous châssis')}</div><div class="bd"><div class="tag">Ateliers poids lourds, bus, ferroviaire</div><h3>Chassis Clean</h3><p>Le véhicule roule lentement au-dessus de la rampe. Le dessous est lavé en 3 à 4 minutes pour un véhicule de 12 m, sans opérateur dessous.</p><span class="go">Découvrir Chassis Clean →</span></div></a>
-<a class="prod" href="/mini-sanimatic/"><div class="im">{SAN_SVG.format(' loading=lazy')}</div><div class="bd"><div class="tag">Collectivités et prestataires de collecte</div><h3>Mini Sanimatic</h3><p>Un camion compact qui lave et désinfecte les bacs roulants sur place, tournée après tournée, grâce à une cuve légère en polyéthylène.</p><span class="go">Découvrir le Mini Sanimatic →</span></div></a>
+<a class="prod" href="/mini-sanimatic/"><div class="im" style="background:#fff">{SAN_IMG.format(' loading=lazy style="object-fit:contain"')}</div><div class="bd"><div class="tag">Collectivités et prestataires de collecte</div><h3>Mini Sanimatic</h3><p>Un camion compact qui lave et désinfecte les bacs roulants sur place, tournée après tournée, grâce à une cuve légère en polyéthylène.</p><span class="go">Découvrir le Mini Sanimatic →</span></div></a>
 <a class="prod" href="/fire-stop/"><div class="im"><img src="/assets/img/firestop-action-960.webp" alt="Intervention au brouillard d'eau avec une unité Fire Stop" loading="lazy"></div><div class="bd"><div class="tag">Marinas, industrie, logistique</div><h3>Fire Stop</h3><p>Des unités mobiles au brouillard d'eau haute pression pour attaquer un départ de feu en quelques secondes, avec peu d'eau.</p><span class="go">Découvrir Fire Stop →</span></div></a>
 </div></div></section>
 
@@ -219,7 +219,7 @@ SAN = f"""
 <div class="acts"><a class="btn w" href="{book_link('mini-sanimatic')}">{book_label('mini-sanimatic')}</a><a class="btn ow" href="#video">Voir la vidéo</a></div>
 <div class="facts"><div><b>≈ 150 kg</b><span>cuve PEHD, contre ≈ 1 370 kg en inox</span></div><div><b>3 modèles</b><span>50–80, 130 et 250</span></div><div><b>2 versions</b><span>eau surchauffée ou eau froide</span></div></div>
 </div>
-<figure class="pic" style="margin:0;background:linear-gradient(#cfdde3 50%,#b9c0c4 50%)">{SAN_SVG.format(' fetchpriority=high style="width:100%;height:100%;object-fit:contain"')}<figcaption>Illustration de principe</figcaption></figure>
+<figure class="pic" style="margin:0;background:#fff;display:grid;place-items:center">{SAN_IMG.format(' fetchpriority=high style="width:100%;height:auto;max-height:100%;object-fit:contain"')}</figure>
 </section>
 
 <section class="band"><div class="wrap split">
@@ -236,11 +236,11 @@ SAN = f"""
 <section class="band dark" id="video"><div class="wrap split">
 <div><h2>Le bac monte, se lave, redescend.</h2>
 <ol class="steps v" style="--n:1;margin-top:40px;gap:34px;color:#fff">
-<li><h3>Le lève-conteneurs saisit le bac</h3><p>Bacs roulants à deux ou quatre roues, au bord du trottoir ou sur le point de regroupement.</p></li>
+<li><h3>Le lève-conteneurs saisit le bac</h3><p>Bacs roulants à deux roues ou conteneurs à quatre roues, au bord du trottoir ou sur le point de regroupement.</p></li>
 <li><h3>Les têtes rotatives lavent l'intérieur</h3><p>Eau haute pression, chaude ou froide selon la version, avec désinfectant si besoin.</p></li>
 <li><h3>Le bac revient propre</h3><p>Les eaux de lavage sont récupérées dans la cuve, rien ne reste sur la chaussée.</p></li>
 </ol></div>
-<div>{video('AR1GfWRVmGs', '<img src="/assets/img/mini-sanimatic.svg" alt="" loading="lazy">', 'Vidéo du Mini Sanimatic en fonctionnement')}</div>
+<div>{video('AR1GfWRVmGs', '<img src="/assets/img/mini-sanimatic-lavage.webp" alt="" loading="lazy">', 'Vidéo du Mini Sanimatic en fonctionnement')}</div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -249,19 +249,22 @@ SAN = f"""
 <p class="src">Chaque modèle existe en version eau surchauffée et en version eau froide. La compatibilité avec vos bacs et vos véhicules se vérifie lors de l'étude.</p>
 </div></section>
 
-<section class="band steel"><div class="wrap">
-<div class="head"><h2>Pour qui ?</h2></div>
-<div class="who">
+<section class="band steel"><div class="wrap split">
+<div><h2>Pour qui ?</h2>
+<div class="who" style="grid-template-columns:1fr;margin-top:28px">
 <div><h3>Communes et intercommunalités</h3><p>Proposer le lavage des bacs aux habitants ou laver le parc en régie.</p></div>
 <div><h3>Syndicats de collecte et de traitement</h3><p>Un service d'hygiène sur tout le territoire, sans investir dans un gros porteur.</p></div>
 <div><h3>Prestataires de lavage de bacs</h3><p>Un camion plus léger pour des tournées plus longues et moins de carburant.</p></div>
 <div><h3>Bailleurs, campings, sites touristiques</h3><p>Des points de regroupement propres, sans odeurs, en pleine saison.</p></div>
-</div></div></section>
+</div></div>
+<figure><img src="/assets/img/mini-sanimatic-conteneur-metal.webp" alt="Mini Sanimatic prenant un conteneur métallique à quatre roues" width="659" height="1024" loading="lazy" style="max-height:760px;width:auto;margin-inline:auto"><figcaption class="cap">Conteneur métallique à quatre roues, photo Cristanini</figcaption></figure>
+</div></section>
+
 
 <section class="band"><div class="wrap faq">
 <div class="head"><h2>Questions fréquentes</h2></div>
 <details><summary>Le camion est-il fourni ?</summary><p>Le Mini Sanimatic est un équipement monté sur châssis. Nous précisons ensemble si l'offre inclut le véhicule ou s'il est installé sur un châssis que vous fournissez.</p></details>
-<details><summary>Quels bacs peut-on laver ?</summary><p>Les bacs roulants de collecte. La compatibilité exacte avec vos formats et vos systèmes de préhension se vérifie lors du premier échange.</p></details>
+<details><summary>Quels bacs peut-on laver ?</summary><p>Les bacs roulants à deux roues et les conteneurs à quatre roues, plastiques ou métalliques. La compatibilité exacte avec vos formats et vos systèmes de préhension se vérifie lors du premier échange.</p></details>
 <details><summary>Que deviennent les eaux de lavage ?</summary><p>Elles sont récupérées dans le compartiment eau sale de la cuve, puis vidées dans un point de rejet autorisé.</p></details>
 <details><summary>Peut-on le voir fonctionner ?</summary><p>Oui : vidéo ci-dessus, puis démonstration ou visite d'usine à Rivoli Veronese selon votre projet.</p></details>
 </div></section>
