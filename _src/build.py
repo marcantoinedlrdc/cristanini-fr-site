@@ -221,7 +221,7 @@ HOME = f"""
 <div class="profils"><span>Vous gérez :</span><a href="/chassis-clean/">un atelier poids lourds ou un dépôt de bus</a><a href="/mini-sanimatic/">une collectivité ou un service de collecte</a><a href="/fire-stop/">une marina ou un site industriel</a></div>
 </div>
 <figure class="pic tri" style="margin:0">
-{img('chassis-clean-camion', 'Chassis Clean lavant le dessous d’un camion, image usine Cristanini', True)}
+{img('chassis-clean-sam300-passage', 'Chassis Clean : un camion passe au-dessus de la rampe de lavage, image Cristanini', True)}
 {img('mini-sanimatic-lance', 'Mini Sanimatic sur porteur compact, opérateur à la lance haute pression', True)}
 {img('fire-stop-bmfs-essence', 'Essai usine : un pompier met en route le BMFS face à un feu d’essence', True)}
 </figure>
@@ -230,7 +230,7 @@ HOME = f"""
 <section class="band" id="machines"><div class="wrap">
 <div class="head"><h2>Trois machines, un même interlocuteur en France.</h2><p>Chaque machine est conçue et fabriquée par Cristanini en Italie. Je vous accompagne de l'étude de votre site jusqu'à la mise en service.</p></div>
 <div class="prods">
-<a class="prod" href="/chassis-clean/"><div class="im">{img('chassis-clean-rails-robot', 'Robot Chassis Clean sur ses rails au sol, groupe haute pression à côté')}</div><div class="bd"><div class="tag">Ateliers poids lourds, bus, ferroviaire</div><h3>Chassis Clean</h3><p>Le véhicule reste à l'arrêt, un robot passe dessous sur deux rails et lave tout le sous-châssis à l'eau chaude haute pression : 6 à 8 minutes pour un véhicule de 12 m.</p><span class="go">Lavage sous châssis automatique →</span></div></a>
+<a class="prod" href="/chassis-clean/"><div class="im">{img('chassis-clean-sam300-rampe', 'Rampe Chassis Clean : 5 buses haute pression posées au sol')}</div><div class="bd"><div class="tag">Ateliers poids lourds, bus, ferroviaire</div><h3>Chassis Clean</h3><p>Une rampe de 5 buses haute pression posée au sol : le véhicule roule au pas au-dessus et tout le dessous est lavé, sans personne sous le camion. Version ferroviaire en fosse.</p><span class="go">Lavage sous châssis →</span></div></a>
 <a class="prod" href="/mini-sanimatic/"><div class="im">{img('mini-sanimatic-bac-1100', 'Mini Sanimatic soulevant un bac de 1 100 litres pour le laver')}</div><div class="bd"><div class="tag">Collectivités et prestataires de collecte</div><h3>Mini Sanimatic</h3><p>Un laveur de bacs sur porteur compact : le bac est soulevé, lavé et désinfecté sur place, environ 1 min 10 du sol au sol pour un bac de 1 100 L.</p><span class="go">Laveur de bacs compact →</span></div></a>
 <a class="prod" href="/fire-stop/"><div class="im">{img('fire-stop-bmfs-palette', 'Unité BMFS sur batterie devant un feu de palettes, essai usine')}</div><div class="bd"><div class="tag">Marinas, industrie, logistique</div><h3>Fire Stop</h3><p>Des unités mobiles au brouillard d'eau haute pression. En essai usine, un feu de 5 L d'essence est éteint en 10 à 11 secondes avec environ 1 L d'eau.</p><span class="go">Brouillard d'eau mobile →</span></div></a>
 </div></div></section>
@@ -255,52 +255,42 @@ HOME = f"""
 
 # ---------------------------------------------------------------- chassis clean
 CC_FAQ, CC_FAQ_LD = faq([
-    ("Faut-il une fosse ?", "Non. Les modèles LCD/12 et LCD/26 se posent au sol : les deux rails sont fixés sur la piste de lavage et le robot est tiré par câble. Le modèle LCR/26 s'installe en fosse, avec un entraînement par chaîne."),
-    ("Quelle place faut-il prévoir ?", "Des rails de 12 m ou de 26 m sous l'emplacement du véhicule, plus le groupe haute pression eau chaude et le coffret de commande à côté de la zone de lavage. La configuration exacte est validée par l'usine à partir de vos plans."),
-    ("Combien d'eau consomme un lavage ?", "Le LCD/12 débite 21 L/min pendant 6 à 8 minutes, soit environ 130 à 170 L pour un véhicule de 12 m. Les modèles 26 m débitent 30 L/min. Les eaux de lavage doivent passer par un débourbeur-séparateur d'hydrocarbures, comme sur toute aire de lavage : on vérifie ensemble votre installation existante."),
-    ("Quelles options existent ?", "Une pompe à détergent, un kit antigel pour travailler jusqu'à 0 °C et une buse rotative Rotojet, annoncée 30 % plus efficace par le fabricant."),
-    ("Combien ça coûte ?", "Le prix dépend du modèle et de l'installation. Après 15 minutes d'échange, je vous indique un ordre de grandeur, puis l'usine établit une offre précise."),
+    ("Faut-il creuser une fosse ?", "Pas pour la version routière : la rampe de buses se pose au sol, sur la piste de lavage, et le véhicule roule au-dessus. La version ferroviaire, elle, s'installe dans la fosse de l'atelier, sous la voie."),
+    ("Comment se passe un lavage ?", "Le conducteur avance au pas au-dessus de la rampe pendant qu'elle projette l'eau haute pression vers le haut. Tout le dessous passe devant les jets, de l'avant à l'arrière. Pour un châssis très encrassé, on refait simplement un passage."),
+    ("Les jets sont-ils réglables ?", "Oui. La rampe porte 5 buses dont on règle l'inclinaison à la main, pour viser longerons, essieux, réservoirs et passages de roue selon vos véhicules."),
+    ("Avec quoi est-elle alimentée ?", "La rampe se raccorde à un groupe haute pression Cristanini, par exemple le Skid Unit 180/21. On choisit le groupe avec l'usine selon vos véhicules, votre cadence et ce que vous avez déjà sur place."),
+    ("D'où vient ce système ?", "Du SAM 300, la rampe que Cristanini fournit pour décontaminer le dessous des véhicules militaires (NRBC). La version civile reprend le même principe pour le lavage des poids lourds et des bus."),
+    ("Et les eaux de lavage ?", "Elles doivent passer par un débourbeur-séparateur d'hydrocarbures, comme sur toute aire de lavage. On vérifie ensemble votre installation existante."),
+    ("Combien ça coûte ?", "Le prix dépend de la version et de l'installation. Après 15 minutes d'échange, je vous indique un ordre de grandeur, puis l'usine établit une offre précise."),
 ])
 
 CC = f"""
 <section class="hero">
 <div class="txt">
-<div class="kick">Chassis Clean · lavage sous châssis automatique</div>
-<h1>Lavage sous châssis automatique pour poids lourds, bus et rames.</h1>
-<p class="lead"><b>Plus personne sous le camion à la lance.</b> Le véhicule reste à l'arrêt au-dessus de deux rails. Un robot passe dessous sur toute la longueur et lave le sous-châssis à l'eau chaude haute pression, avec une rampe de buses oscillante.</p>
+<div class="kick">Chassis Clean · lavage sous châssis</div>
+<h1>Lavage sous châssis pour poids lourds, bus et rames.</h1>
+<p class="lead"><b>Plus personne sous le camion à la lance.</b> Une rampe de 5 buses haute pression est posée au sol. Le véhicule roule au pas au-dessus et tout le dessous passe devant les jets. Pour le ferroviaire, le système est installé dans la fosse et la rame passe par-dessus.</p>
 <div class="acts"><a class="btn w" href="{book_link('chassis-clean')}">{book_label('chassis-clean')}</a><a class="btn ow" href="#video">Voir la vidéo</a></div>
-<div class="facts"><div><b>6–8 min</b><span>pour un véhicule de 12 m</span></div><div><b>12 ou 26&nbsp;m</b><span>de longueur lavée</span></div><div><b>80–90 °C</b><span>eau chaude, 180 à 200 bar</span></div></div>
+<div class="facts"><div><b>5 buses</b><span>inclinables à la main</span></div><div><b>Au sol</b><span>sans fosse pour la route</span></div><div><b>Au pas</b><span>le véhicule passe au-dessus</span></div></div>
 </div>
-<figure class="pic" style="margin:0">{img('chassis-clean-camion', 'Chassis Clean : la rampe de buses lave le dessous d’un camion à l’arrêt', True)}<figcaption>Image usine Cristanini</figcaption></figure>
+<figure class="pic" style="margin:0">{img('chassis-clean-sam300-rampe', 'Rampe Chassis Clean : 5 buses haute pression posées au sol, jets dirigés vers le haut', True)}<figcaption>Image Cristanini (vidéo SAM 300)</figcaption></figure>
 </section>
 
 <section class="band steel"><div class="wrap">
 <div class="head"><h2>Aujourd'hui, quelqu'un passe sous le véhicule.</h2><p>Le dessous doit être propre avant une inspection ou une réparation. C'est du temps d'atelier qui ne répare rien, dans la boue et la graisse.</p></div>
 <div class="cmp">
 <div><figure>{img('nettoyage-manuel-poids-lourd', 'Mécaniciens au travail sous un poids lourd encrassé')}</figure><div class="bd"><span class="lab">Aujourd'hui</span><h3>Lavage manuel à la lance</h3><ul><li>Un opérateur mobilisé sous le véhicule</li><li>Boue, graisse et projections sur la personne</li><li>Un résultat qui dépend de qui tient la lance</li></ul></div></div>
-<div class="yes"><figure>{img('chassis-clean-rails-robot', 'Robot Chassis Clean posé sur ses rails, prêt à passer sous le véhicule')}</figure><div class="bd"><span class="lab">Avec Chassis Clean</span><h3>Le robot passe sous le véhicule</h3><ul><li>Le véhicule s'arrête, le robot lave</li><li>Même résultat à chaque lavage</li><li>Jusqu'à 50 % de temps de main-d'œuvre en moins sur le lavage et la mécanique, selon le fabricant</li></ul></div></div>
+<div class="yes"><figure>{img('chassis-clean-sam300-passage', 'Un camion roule au-dessus de la rampe Chassis Clean, les jets lavent le dessous')}</figure><div class="bd"><span class="lab">Avec Chassis Clean</span><h3>Le véhicule passe au-dessus de la rampe</h3><ul><li>Le conducteur roule au pas, la rampe lave</li><li>Personne sous le véhicule</li><li>Même réglage des jets, même résultat à chaque passage</li></ul></div></div>
 </div></div></section>
 
 <section class="band" id="video"><div class="wrap split">
-<div><h2>Le véhicule s'arrête. Le robot fait le reste.</h2>
+<div><h2>Le véhicule avance. Les jets font le reste.</h2>
 <ol class="steps v" style="--n:1;margin-top:40px;gap:34px">
-<li><h3>Le véhicule se place au-dessus des rails</h3><p>Il s'arrête dans l'axe de la zone de lavage, moteur coupé.</p></li>
-<li><h3>Le robot parcourt toute la longueur</h3><p>Sa rampe de buses oscille pour atteindre longerons, essieux, réservoirs et passages de roue.</p></li>
-<li><h3>Le dessous est prêt pour l'atelier</h3><p>Eau à 80–90 °C, 180 à 200 bar, sans personne sous le véhicule.</p></li>
+<li><h3>La rampe est posée sur la piste</h3><p>Ses 5 buses sont orientées une fois pour toutes selon vos véhicules.</p></li>
+<li><h3>Le véhicule roule au pas au-dessus</h3><p>L'eau haute pression balaie le dessous de l'avant à l'arrière : longerons, essieux, réservoirs, passages de roue.</p></li>
+<li><h3>Le dessous est prêt pour l'atelier</h3><p>Un deuxième passage si le châssis est très chargé, et personne n'est allé dessous.</p></li>
 </ol></div>
-<div>{video('v_OJvkQIOXM', '', 'Vidéo Chassis Clean, images d’archive Cristanini', 'Images d’archive Cristanini.')}</div>
-</div></section>
-
-<section class="band dark"><div class="wrap">
-<div class="head"><h2>Trois modèles</h2><p>Temps moyens de lavage donnés par le fabricant, selon l'encrassement.</p></div>
-<div class="tblw"><table class="tbl">
-<thead><tr><th scope="col">Modèle</th><th scope="col">Longueur lavée</th><th scope="col">Installation</th><th scope="col">Temps moyen</th><th scope="col">Pression</th><th scope="col">Débit</th><th scope="col">Puissance</th></tr></thead>
-<tbody>
-<tr><th scope="row">LCD/12</th><td>12 m</td><td>au sol</td><td>6 à 8 min</td><td>180 bar</td><td>21 L/min</td><td>10 kW</td></tr>
-<tr><th scope="row">LCD/26</th><td>26 m</td><td>au sol</td><td>12 à 16 min</td><td>200 bar</td><td>30 L/min</td><td>15 kW</td></tr>
-<tr><th scope="row">LCR/26</th><td>26 m</td><td>en fosse</td><td>12 à 16 min</td><td>200 bar</td><td>30 L/min</td><td>15 kW</td></tr>
-</tbody></table></div>
-<p class="src">Eau chaude 80 à 90 °C sur tous les modèles. Source : fiche technique Cristanini FD 930 (2025).</p>
+<div>{video('l4FZhoFc4yQ', img('chassis-clean-sam300-passage', 'Camion passant au-dessus de la rampe de lavage'), 'Vidéo Cristanini : un camion passe au-dessus de la rampe', 'Vidéo Cristanini de la version de décontamination militaire (SAM 300M), même principe que la version civile.')}</div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -312,9 +302,9 @@ CC = f"""
 </div></div></section>
 
 <section class="band steel" id="ferroviaire"><div class="wrap split rev">
-<div><h2>Aussi pour le matériel ferroviaire.</h2>
-<p class="lead2">En version LCR/26, le robot est installé dans la fosse et entraîné par chaîne. La rame reste à l'arrêt au-dessus, le dessous de caisse est lavé sans opérateur dans la fosse à la lance.</p>
-<ul class="chk"><li>Robot intégré dans la fosse d'inspection</li><li>Jusqu'à 26 m lavés par cycle</li><li>Configuration étudiée selon l'atelier et le matériel roulant</li></ul>
+<div><h2>Version ferroviaire : la rame passe par-dessus.</h2>
+<p class="lead2">Pour le matériel roulant, les jets sont installés dans la fosse de l'atelier, sous la voie. La rame avance lentement au-dessus et son dessous de caisse est lavé sans opérateur dans la fosse à la lance.</p>
+<ul class="chk"><li>Système intégré dans la fosse d'inspection</li><li>La rame roule, les jets restent en place</li><li>Configuration étudiée avec l'usine selon l'atelier et le matériel roulant</li></ul>
 <a class="btn o" href="{book_link('chassis-clean')}">Parler de votre atelier</a></div>
 <figure>{img('chassis-clean-ferroviaire-fosse', 'Lavage du dessous d’une rame depuis la fosse d’inspection')}<figcaption class="cap">Illustration</figcaption></figure>
 </div></section>
@@ -327,13 +317,13 @@ CC = f"""
 """
 
 CC_LD = [
-    product("chassis-clean", "Chassis Clean", "Lavage sous châssis automatique pour poids lourds, bus et matériel ferroviaire : un robot sur rails lave le dessous du véhicule à l'arrêt.",
-            "/assets/img/chassis-clean-camion.webp",
-            [("Longueur lavée", "12 m ou 26 m"), ("Temps moyen de lavage", "6 à 8 min (12 m), 12 à 16 min (26 m)"),
-             ("Pression", "180 à 200 bar"), ("Débit", "21 à 30 L/min"), ("Température de l'eau", "80 à 90 °C"),
-             ("Puissance", "10 à 15 kW"), ("Installation", "au sol (LCD) ou en fosse (LCR)")]),
+    product("chassis-clean", "Chassis Clean", "Lavage sous châssis pour poids lourds, bus et matériel ferroviaire : le véhicule roule au pas au-dessus d'une rampe de buses haute pression posée au sol (route) ou installée en fosse (ferroviaire).",
+            "/assets/img/chassis-clean-sam300-rampe.webp",
+            [("Buses", "5, inclinaison réglable à la main"), ("Installation route", "rampe posée au sol, sans fosse"),
+             ("Installation ferroviaire", "en fosse, la rame passe par-dessus"), ("Alimentation", "groupe haute pression Cristanini (par exemple Skid Unit 180/21)"),
+             ("Origine", "rampe SAM 300 de décontamination des véhicules")]),
     CC_FAQ_LD,
-    video_ld("v_OJvkQIOXM", "Chassis Clean, lavage sous châssis automatique", "Images d'archive Cristanini du robot Chassis Clean lavant le dessous de poids lourds."),
+    video_ld("l4FZhoFc4yQ", "Rampe de lavage sous châssis Cristanini (SAM 300M)", "Un camion roule au pas au-dessus de la rampe à 5 buses haute pression de Cristanini, qui lave tout le dessous du véhicule."),
 ]
 
 # ---------------------------------------------------------------- mini sanimatic
@@ -525,8 +515,9 @@ LEGAL = f"""
 <section class="band"><div class="wrap prose">
 <h1>Mentions légales</h1>
 <h2>Éditeur du site</h2>
-<p>Cristanini S.p.A.<br>Via Porton 5, 37010 Rivoli Veronese (VR), Italie<br>Numéro de TVA : IT 01281250231<br>Téléphone : +39 045 6269400</p>
-<p>Contact commercial pour la France : {CONTACT}, agent commercial de Cristanini, <a href="mailto:{MAIL}">{MAIL}</a></p>
+<p>Cristanini S.p.A., société par actions de droit italien<br>Via Porton 5, 37010 Rivoli Veronese (VR), Italie<br>Numéro de TVA : IT01281250231<br>Téléphone : +39 045 6269400<br>E-mail : <a href="mailto:cristanini@cristanini.it">cristanini@cristanini.it</a><br>Site : <a href="https://www.cristanini.it/" rel="noopener">cristanini.it</a></p>
+<h2>Directeur de la publication</h2>
+<p>{CONTACT}, agent commercial de Cristanini pour la France, <a href="mailto:{MAIL}">{MAIL}</a></p>
 <h2>Hébergement</h2>
 <p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
 <h2>Propriété intellectuelle</h2>
@@ -590,7 +581,7 @@ HOME_LD = [{"@type": "WebSite", "@id": f"{SITE}/#site", "name": "Cristanini, con
 
 PAGES = {
     "index.html": ("/", "Lavage sous châssis, laveur de bacs, brouillard d'eau | Cristanini", "Machines Cristanini en France : lavage sous châssis automatique des poids lourds, laveur de bacs à déchets compact et brouillard d'eau mobile contre l'incendie.", HOME, None, "home", HOME_LD),
-    "chassis-clean/index.html": ("/chassis-clean/", "Lavage sous châssis automatique poids lourds et bus | Chassis Clean", "Chassis Clean lave le dessous des poids lourds, bus et rames à l'arrêt : un robot sur rails, eau à 80–90 °C, 6 à 8 minutes pour un véhicule de 12 m.", CC, "/chassis-clean/", "chassis-clean", CC_LD),
+    "chassis-clean/index.html": ("/chassis-clean/", "Lavage sous châssis poids lourds, bus et rames | Chassis Clean", "Chassis Clean lave le dessous des poids lourds, bus et rames : le véhicule roule au pas au-dessus d'une rampe de 5 buses haute pression posée au sol.", CC, "/chassis-clean/", "chassis-clean", CC_LD),
     "mini-sanimatic/index.html": ("/mini-sanimatic/", "Laveur de bacs à déchets compact | Mini Sanimatic Cristanini", "Le Mini Sanimatic lave et désinfecte les bacs roulants sur place depuis un porteur compact : environ 1 min 10 pour un bac de 1 100 L, cuve légère en polyéthylène.", SAN, "/mini-sanimatic/", "mini-sanimatic", SAN_LD),
     "fire-stop/index.html": ("/fire-stop/", "Brouillard d'eau mobile pour marinas et industrie | Fire Stop", "BMFS sur batterie pour les marinas et Fire Stop 200/30 pour l'industrie : première intervention au brouillard d'eau haute pression, avec très peu d'eau.", FS, "/fire-stop/", "fire-stop", FS_LD),
     "rendez-vous/index.html": ("/rendez-vous/", "Prendre rendez-vous, 15 minutes en visio | Cristanini", "Réservez 15 minutes en visio avec le contact France de Cristanini pour savoir si une machine est adaptée à votre site.", RDV, None, "home", []),
@@ -602,10 +593,10 @@ NAMES = {"chassis-clean": "Chassis Clean", "mini-sanimatic": "Mini Sanimatic", "
 
 LLMS = f"""# Cristanini, contact France
 
-> Site français du fabricant italien Cristanini S.p.A. (Rivoli Veronese, depuis 1972). Trois machines proposées en France : Chassis Clean (lavage sous châssis automatique des poids lourds, bus et rames), Mini Sanimatic (laveur de bacs à déchets sur porteur compact) et Fire Stop (première intervention incendie au brouillard d'eau haute pression). Contact commercial France : {CONTACT}, {MAIL}. Prise de rendez-vous : 15 minutes en visio.
+> Site français du fabricant italien Cristanini S.p.A. (Rivoli Veronese, depuis 1972). Trois machines proposées en France : Chassis Clean (lavage sous châssis des poids lourds, bus et rames par passage au-dessus d'une rampe de buses), Mini Sanimatic (laveur de bacs à déchets sur porteur compact) et Fire Stop (première intervention incendie au brouillard d'eau haute pression). Contact commercial France : {CONTACT}, {MAIL}. Prise de rendez-vous : 15 minutes en visio.
 
 ## Machines
-- [Chassis Clean]({SITE}/chassis-clean/) : le véhicule reste à l'arrêt, un robot sur deux rails lave le dessous à 80–90 °C et 180–200 bar. LCD/12 (12 m, 6–8 min, au sol), LCD/26 et LCR/26 (26 m, 12–16 min, au sol ou en fosse). Source : fiche Cristanini FD 930.
+- [Chassis Clean]({SITE}/chassis-clean/) : lavage sous châssis par passage. Version routière : rampe de 5 buses haute pression à inclinaison réglable, posée au sol, le véhicule roule au pas au-dessus (même principe que la rampe SAM 300 de décontamination militaire). Version ferroviaire : système en fosse, la rame passe par-dessus. Alimentation par un groupe haute pression Cristanini.
 - [Mini Sanimatic]({SITE}/mini-sanimatic/) : laveur de bacs à déchets compact, environ 1 min 10 du sol au sol pour un bac de 1 100 L, cuve PEHD de 1 100 à 1 300 L d'environ 150 kg, modèles 50–80, 130 et 250.
 - [Fire Stop]({SITE}/fire-stop/) : BMFS sur batterie (90 bar, 10 m de flexible, 32 kg, feu de 5 L d'essence éteint en 10–11 s avec environ 1 L d'eau en essai usine) et Fire Stop 200/30 (180 bar, 12 L/min, 40 m de flexible).
 
