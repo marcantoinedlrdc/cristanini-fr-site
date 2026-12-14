@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" preserveAspectRatio="xMidYMid slice">
+<title id="t">Mini Sanimatic</title>
+<desc id="d">Illustration de principe : camion compact équipé du Mini Sanimatic, un bac roulant retourné au-dessus des têtes de lavage rotatives.</desc>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdde3"/><stop offset="1" stop-color="#eef2f3"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d7684"/><stop offset="1" stop-color="#22323b"/></linearGradient>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe3e6"/></linearGradient>
+<linearGradient id="tank" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e8eef1"/><stop offset="1" stop-color="#b9c6cd"/></linearGradient>
+<linearGradient id="bin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3f9762"/><stop offset="1" stop-color="#256342"/></linearGradient>
+</defs>
+<rect width="800" height="500" fill="url(#sky)"/>
+<path d="M0 300 C120 270 220 290 330 276 S560 250 800 282 V420 H0Z" fill="#dfe6e9"/>
+<path d="M0 330 C160 312 300 326 450 314 S680 300 800 318 V420 H0Z" fill="#d2dadd"/>
+<rect y="418" width="800" height="82" fill="#b9c0c4"/>
+<rect y="418" width="800" height="6" fill="#a7afb3"/>
+<g fill="#fff" opacity=".8"><rect x="40" y="462" width="70" height="6"/><rect x="190" y="462" width="70" height="6"/><rect x="340" y="462" width="70" height="6"/><rect x="490" y="462" width="70" height="6"/><rect x="640" y="462" width="70" height="6"/></g>
+<ellipse cx="400" cy="424" rx="330" ry="14" fill="#7d878c" opacity=".45"/>
+<!-- chassis -->
+<rect x="118" y="352" width="540" height="22" rx="3" fill="#2a2e31"/>
+<!-- body -->
+<rect x="282" y="186" width="334" height="168" fill="url(#body)" stroke="#c3c9cd"/>
+<rect x="282" y="186" width="334" height="12" fill="#c9ced2"/>
+<rect x="282" y="318" width="334" height="22" fill="#ed1c24"/>
+<rect x="282" y="340" width="334" height="5" fill="#b3141b"/>
+<!-- tank seen through access -->
+<rect x="300" y="210" width="176" height="96" rx="22" fill="url(#tank)" stroke="#9fb0b8" stroke-width="2"/>
+<rect x="318" y="202" width="40" height="12" rx="3" fill="#9fb0b8"/>
+<line x1="388" y1="214" x2="388" y2="302" stroke="#9fb0b8" stroke-width="2" stroke-dasharray="5 5"/>
+<rect x="490" y="210" width="108" height="96" fill="#e9eced" stroke="#c3c9cd"/>
+<g stroke="#c3c9cd" stroke-width="3"><line x1="502" y1="228" x2="586" y2="228"/><line x1="502" y1="244" x2="586" y2="244"/><line x1="502" y1="260" x2="586" y2="260"/><line x1="502" y1="276" x2="586" y2="276"/></g>
+<!-- cab -->
+<path d="M120 372 V250 C120 214 140 196 176 194 H262 C274 194 280 202 280 214 V372Z" fill="url(#body)" stroke="#c3c9cd"/>
+<path d="M132 258 C134 226 150 210 178 208 H220 V272 H132Z" fill="url(#glass)"/>
+<path d="M230 208 H266 V272 H230Z" fill="url(#glass)"/>
+<path d="M140 222 L170 212" stroke="#fff" stroke-width="5" opacity=".35" stroke-linecap="round"/>
+<rect x="120" y="318" width="160" height="22" fill="#ed1c24"/>
+<rect x="120" y="340" width="160" height="5" fill="#b3141b"/>
+<rect x="110" y="300" width="14" height="40" rx="3" fill="#2a2e31"/>
+<rect x="112" y="350" width="40" height="20" rx="4" fill="#2a2e31"/>
+<rect x="114" y="282" width="10" height="16" rx="2" fill="#ffd34d"/>
+<rect x="104" y="214" width="6" height="40" rx="2" fill="#2a2e31"/>
+<line x1="246" y1="282" x2="262" y2="282" stroke="#9aa3a8" stroke-width="4" stroke-linecap="round"/>
+<!-- wheels -->
+<g><circle cx="196" cy="384" r="40" fill="#1b1d1f"/><circle cx="196" cy="384" r="20" fill="#8d969b"/><circle cx="196" cy="384" r="8" fill="#2a2e31"/></g>
+<g><circle cx="526" cy="384" r="40" fill="#1b1d1f"/><circle cx="526" cy="384" r="20" fill="#8d969b"/><circle cx="526" cy="384" r="8" fill="#2a2e31"/></g>
+<path d="M150 352 A48 48 0 0 1 242 352" fill="none" stroke="#2a2e31" stroke-width="8"/>
+<path d="M480 352 A48 48 0 0 1 572 352" fill="none" stroke="#2a2e31" stroke-width="8"/>
+<!-- rear lifter and wash chamber -->
+<rect x="616" y="210" width="62" height="144" fill="#d4d9dc" stroke="#aeb6bb"/>
+<rect x="616" y="196" width="78" height="18" fill="#aeb6bb"/>
+<rect x="680" y="214" width="10" height="150" fill="#2a2e31"/>
+<path d="M690 250 L716 236 L716 248 L694 262Z" fill="#2a2e31"/>
+<!-- inverted bin -->
+<g transform="translate(661 120) rotate(180)">
+<path d="M-44 -30 H44 L38 74 H-38Z" fill="url(#bin)"/>
+<rect x="-48" y="-40" width="96" height="12" rx="3" fill="#2c6b48"/>
+<rect x="-50" y="66" width="100" height="10" rx="3" fill="#1f5236"/>
+<circle cx="-30" cy="86" r="10" fill="#1b1d1f"/><circle cx="30" cy="86" r="10" fill="#1b1d1f"/>
+<line x1="-38" y1="10" x2="38" y2="10" stroke="#2c6b48" stroke-width="3"/>
+</g>
+<!-- spray -->
+<g stroke="#9fd8f0" stroke-width="3" stroke-linecap="round" opacity=".85">
+<line x1="655" y1="196" x2="626" y2="112"/><line x1="655" y1="196" x2="644" y2="104"/><line x1="655" y1="196" x2="662" y2="102"/><line x1="655" y1="196" x2="680" y2="106"/><line x1="655" y1="196" x2="696" y2="118"/>
+</g>
+<g fill="#bfe3f3" opacity=".75"><circle cx="630" cy="126" r="3"/><circle cx="690" cy="128" r="3"/><circle cx="650" cy="118" r="2.5"/><circle cx="672" cy="116" r="2.5"/><circle cx="640" cy="150" r="2"/><circle cx="682" cy="150" r="2"/></g>
+<rect x="648" y="188" width="14" height="10" rx="2" fill="#2a2e31"/>
+<!-- labels -->
+<g font-family="Archivo,Arial,sans-serif" font-size="17" font-weight="700" fill="#16181a">
+<line x1="388" y1="258" x2="388" y2="150" stroke="#16181a" stroke-width="1.5"/><circle cx="388" cy="258" r="4" fill="#16181a"/>
+<text x="300" y="128">Cuve PEHD brevetée</text><text x="300" y="146" font-weight="400" font-size="15">eau propre et eau sale</text>
+<line x1="655" y1="192" x2="560" y2="96" stroke="#16181a" stroke-width="1.5"/>
+<text x="470" y="64">Têtes de lavage</text><text x="470" y="82" font-weight="400" font-size="15">rotatives, dans le bac retourné</text>
+<line x1="712" y1="250" x2="752" y2="284" stroke="#16181a" stroke-width="1.5"/>
+<text x="792" y="304" text-anchor="end">Lève-</text><text x="792" y="322" text-anchor="end">conteneurs</text>
+</g>
+</svg>

@@ -1,11 +1,10 @@
 # cristanini.fr
 
-Site vitrine BMFS (Battery Mini FireStop), FireStop 200/30 et Water Mist pour les marinas.
-HTML/CSS/JS statique, sans build. Publié par GitHub Pages sur le domaine cristanini.fr (fichier CNAME).
+Site France de Cristanini : Chassis Clean, Mini Sanimatic et Fire Stop (BMFS, Fire Stop 200/30), prise de rendez-vous et pages légales.
+HTML/CSS statique publié par GitHub Pages sur cristanini.fr (fichier CNAME).
 
-- `index.html` : page BMFS (/)
-- `firestop.html` : /firestop
-- `water-mist.html` : /water-mist
-- `assets/` : images, polices, brochures PDF
-
-Copie exacte du site publié le 14 décembre 2026, reprise de l'ancien hébergement ChatGPT Sites.
+- Les pages sont générées par `_src/build.py` (Python 3, sans dépendance) : `python3 _src/build.py` depuis la racine, puis commit.
+- Liens de réservation : dictionnaire `BOOK` en haut du script. `None` = e-mail prérempli ; mettre le lien Cal.com quand il existe.
+- `assets/site.css`, `assets/site.js` (menu mobile, vidéos YouTube chargées au clic), `assets/fonts/` (Archivo auto-hébergée), `assets/img/`.
+- Anciennes adresses `firestop.html` et `water-mist.html` redirigent vers `/fire-stop/`.
+- Aucun cookie, aucun traceur.
