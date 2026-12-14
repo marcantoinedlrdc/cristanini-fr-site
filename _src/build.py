@@ -15,14 +15,14 @@ TODAY = "2026-12-14"
 
 # Liens de réservation. None = e-mail prérempli en attendant le lien Cal.com.
 BOOK = {
-    "chassis-clean": None,
-    "mini-sanimatic": "https://bookings.cloud.microsoft/bookwithme/user/53c2d5e2a3b8459ba1f95237d13d5c7a@cristanini.it/meetingtype/_73LxsNhHEmehi9JW1G8Uw2?bookingcode=8ec41fbe-c4bd-424b-a6a0-72f0ac557271&anonymous&ismsaljsauthenabled",
-    "fire-stop": None,
+    "chassis-clean": "https://cal.com/cristanini/chassis-clean",
+    "mini-sanimatic": "https://cal.com/cristanini/mini-sanimatic",
+    "fire-stop": "https://cal.com/cristanini/fire-stop",
 }
 QUESTIONS = {
-    "chassis-clean": ("Projet Chassis Clean", "Bonjour,\n\nJe souhaite un échange de 10 minutes sur Chassis Clean.\n\nSite et ville :\nVéhicules concernés (camions, bus, rames...) et nombre par semaine :\nLavage sous châssis aujourd'hui (manuel, prestataire...) :\nCréneaux qui me conviennent :\n\nMerci,\n"),
-    "mini-sanimatic": ("Projet Mini Sanimatic", "Bonjour,\n\nJe souhaite un échange de 10 minutes sur le Mini Sanimatic.\n\nCollectivité ou entreprise :\nNombre de bacs à laver et volumes (L) :\nLavage des bacs aujourd'hui (en régie, prestataire, aucun) :\nCréneaux qui me conviennent :\n\nMerci,\n"),
-    "fire-stop": ("Projet Fire Stop", "Bonjour,\n\nJe souhaite un échange de 10 minutes sur les équipements Fire Stop.\n\nSite (marina, industrie, logistique...) et ville :\nRisque à couvrir et équipe de première intervention :\nCréneaux qui me conviennent :\n\nMerci,\n"),
+    "chassis-clean": ("Projet Chassis Clean", "Bonjour,\n\nJe souhaite un échange de 15 minutes sur Chassis Clean.\n\nSite et ville :\nVéhicules concernés (camions, bus, rames...) et nombre par semaine :\nLavage sous châssis aujourd'hui (manuel, prestataire...) :\nCréneaux qui me conviennent :\n\nMerci,\n"),
+    "mini-sanimatic": ("Projet Mini Sanimatic", "Bonjour,\n\nJe souhaite un échange de 15 minutes sur le Mini Sanimatic.\n\nCollectivité ou entreprise :\nNombre de bacs à laver et volumes (L) :\nLavage des bacs aujourd'hui (en régie, prestataire, aucun) :\nCréneaux qui me conviennent :\n\nMerci,\n"),
+    "fire-stop": ("Projet Fire Stop", "Bonjour,\n\nJe souhaite un échange de 15 minutes sur les équipements Fire Stop.\n\nSite (marina, industrie, logistique...) et ville :\nRisque à couvrir et équipe de première intervention :\nCréneaux qui me conviennent :\n\nMerci,\n"),
 }
 
 
@@ -115,7 +115,7 @@ HOME = f"""
 <div class="kick">Cristanini, fabricant italien depuis Rivoli Veronese</div>
 <h1>Laver, désinfecter, éteindre. Sans mobiliser vos équipes.</h1>
 <p class="lead">Trois machines conçues pour les tâches que personne ne veut faire à la main : le dessous des poids lourds, les bacs à déchets et la première intervention sur un départ de feu.</p>
-<div class="acts"><a class="btn w" href="/rendez-vous/">Prendre rendez-vous, 10 minutes</a><a class="btn ow" href="#machines">Voir les machines</a></div>
+<div class="acts"><a class="btn w" href="/rendez-vous/">Prendre rendez-vous, 15 minutes</a><a class="btn ow" href="#machines">Voir les machines</a></div>
 </div>
 <figure class="pic" style="margin:0">{img('chassis-clean-routier-hero-v3','Rampe Chassis Clean lavant le dessous d’un poids lourd', True)}<figcaption>Chassis Clean, illustration</figcaption></figure>
 </section>
@@ -131,7 +131,7 @@ HOME = f"""
 <section class="band dark"><div class="wrap">
 <div class="head"><h2>Comment se passe un projet</h2><p>Pas de démarche commerciale interminable : on vérifie vite si la machine a du sens chez vous.</p></div>
 <ol class="steps" style="--n:3">
-<li><h3>10 minutes en visio</h3><p>Vous me décrivez votre site, vos véhicules ou vos bacs. Je vous dis franchement si une machine Cristanini est adaptée.</p></li>
+<li><h3>15 minutes en visio</h3><p>Vous me décrivez votre site, vos véhicules ou vos bacs. Je vous dis franchement si une machine Cristanini est adaptée.</p></li>
 <li><h3>Étude de votre site</h3><p>Plans, photos, contraintes d'eau et d'énergie : l'usine valide la configuration adaptée.</p></li>
 <li><h3>Offre et démonstration</h3><p>Une offre chiffrée par l'usine, et si besoin une démonstration ou une visite à Rivoli Veronese.</p></li>
 </ol></div></section>
@@ -205,9 +205,9 @@ CC = f"""
 <details><summary>Faut-il une fosse ?</summary><p>Non. Le système peut être posé au sol sur la piste de lavage ou intégré dans une fosse existante. Le choix dépend de votre atelier et de vos véhicules.</p></details>
 <details><summary>Quelle place faut-il prévoir ?</summary><p>La longueur de la zone de lavage dépend de la configuration choisie (12, 18 ou 24 m). Le groupe technique peut être installé à distance, dans un local voisin.</p></details>
 <details><summary>Peut-on ajouter un détergent ou une protection hors gel ?</summary><p>Oui, un kit détergent et un kit antigel automatique existent en option.</p></details>
-<details><summary>Combien ça coûte ?</summary><p>Le prix dépend de la configuration. Après 10 minutes d'échange, je vous indique un ordre de grandeur, puis l'usine établit une offre précise.</p></details>
+<details><summary>Combien ça coûte ?</summary><p>Le prix dépend de la configuration. Après 15 minutes d'échange, je vous indique un ordre de grandeur, puis l'usine établit une offre précise.</p></details>
 </div></section>
-{cta('chassis-clean', 'Votre piste ou votre atelier peut-il accueillir Chassis Clean ?', 'En 10 minutes, on regarde vos véhicules, votre espace et votre lavage actuel. Vous saurez tout de suite si le projet tient la route.')}
+{cta('chassis-clean', 'Votre piste ou votre atelier peut-il accueillir Chassis Clean ?', 'En 15 minutes, on regarde vos véhicules, votre espace et votre lavage actuel. Vous saurez tout de suite si le projet tient la route.')}
 """
 
 # ---------------------------------------------------------------- mini sanimatic
@@ -269,7 +269,7 @@ SAN = f"""
 <details><summary>Que deviennent les eaux de lavage ?</summary><p>Elles sont récupérées dans le compartiment eau sale de la cuve, puis vidées dans un point de rejet autorisé.</p></details>
 <details><summary>Peut-on le voir fonctionner ?</summary><p>Oui : vidéo ci-dessus, puis démonstration ou visite d'usine à Rivoli Veronese selon votre projet.</p></details>
 </div></section>
-{cta('mini-sanimatic', 'Vous lavez vos bacs, ou vous aimeriez le faire ?', 'En 10 minutes en visio, on regarde votre parc de bacs, vos tournées et votre organisation actuelle.')}
+{cta('mini-sanimatic', 'Vous lavez vos bacs, ou vous aimeriez le faire ?', 'En 15 minutes en visio, on regarde votre parc de bacs, vos tournées et votre organisation actuelle.')}
 """
 
 # ---------------------------------------------------------------- fire stop
@@ -325,7 +325,7 @@ FS = f"""
 <div><h3>Énergie et sites Seveso</h3><p>Services incendie privés et équipes de sécurité.</p></div>
 <div><h3>Sécurité mobile</h3><p>Équipes d'intervention sur véhicule léger.</p></div>
 </div></div></section>
-{cta('fire-stop', 'Préparons votre première intervention.', 'En 10 minutes, on regarde les zones à couvrir, vos accès et votre équipe. Vous saurez quelle unité convient et combien en prévoir.')}
+{cta('fire-stop', 'Préparons votre première intervention.', 'En 15 minutes, on regarde les zones à couvrir, vos accès et votre équipe. Vous saurez quelle unité convient et combien en prévoir.')}
 """
 
 # ---------------------------------------------------------------- rendez-vous
@@ -336,14 +336,14 @@ def book_card(key, name, items, note):
 
 RDV = f"""
 <section class="band on-red"><div class="wrap">
-<h1>10 minutes pour savoir si la machine a du sens chez vous.</h1>
+<h1>15 minutes pour savoir si la machine a du sens chez vous.</h1>
 <p class="lead2" style="max-width:40em">Un échange en visio, sans engagement. Vous décrivez votre site, je vous dis franchement si une machine Cristanini est adaptée, et ce que serait l'étape suivante.</p>
 </div></section>
 <section class="band"><div class="wrap">
 <div class="book">
-{book_card('chassis-clean', 'Chassis Clean', ['Votre site et vos véhicules', 'Votre lavage sous châssis aujourd’hui', 'La place disponible'], 'Je vous réponds sous 24 h ouvrées avec un créneau.' if not BOOK['chassis-clean'] else 'Visio de 10 minutes.')}
-{book_card('mini-sanimatic', 'Mini Sanimatic', ['Votre parc de bacs', 'Vos tournées', 'Votre organisation actuelle'], 'Visio Teams de 10 minutes, créneau au choix.' if BOOK['mini-sanimatic'] else 'Je vous réponds sous 24 h ouvrées avec un créneau.')}
-{book_card('fire-stop', 'Fire Stop', ['Les zones à couvrir', 'Vos accès', 'Votre équipe de première intervention'], 'Je vous réponds sous 24 h ouvrées avec un créneau.' if not BOOK['fire-stop'] else 'Visio de 10 minutes.')}
+{book_card('chassis-clean', 'Chassis Clean', ['Votre site et vos véhicules', 'Votre lavage sous châssis aujourd’hui', 'La place disponible'], 'Je vous réponds sous 24 h ouvrées avec un créneau.' if not BOOK['chassis-clean'] else 'Visio de 15 minutes.')}
+{book_card('mini-sanimatic', 'Mini Sanimatic', ['Votre parc de bacs', 'Vos tournées', 'Votre organisation actuelle'], 'Visio de 15 minutes, créneau au choix.' if BOOK['mini-sanimatic'] else 'Je vous réponds sous 24 h ouvrées avec un créneau.')}
+{book_card('fire-stop', 'Fire Stop', ['Les zones à couvrir', 'Vos accès', 'Votre équipe de première intervention'], 'Je vous réponds sous 24 h ouvrées avec un créneau.' if not BOOK['fire-stop'] else 'Visio de 15 minutes.')}
 </div>
 <p class="src" style="margin-top:28px">Vous préférez écrire ? <a href="mailto:{MAIL}">{MAIL}</a>. Les informations que vous transmettez servent uniquement à préparer l'échange (voir <a href="/confidentialite/">confidentialité</a>).</p>
 </div></section>
@@ -393,7 +393,7 @@ PAGES = {
     "chassis-clean/index.html": ("/chassis-clean/", "Chassis Clean : lavage automatique sous châssis | Cristanini", "Chassis Clean lave le dessous des poids lourds, bus et rames en 3 à 4 minutes, sans opérateur sous le véhicule.", CC, "/chassis-clean/"),
     "mini-sanimatic/index.html": ("/mini-sanimatic/", "Mini Sanimatic : lavage et désinfection des bacs | Cristanini", "Le Mini Sanimatic lave et désinfecte les bacs roulants sur place depuis un camion compact, grâce à une cuve brevetée en polyéthylène.", SAN, "/mini-sanimatic/"),
     "fire-stop/index.html": ("/fire-stop/", "Fire Stop : première intervention au brouillard d'eau | Cristanini", "BMFS sur batterie pour les marinas et Fire Stop 200/30 pour l'industrie : première intervention incendie au brouillard d'eau haute pression.", FS, "/fire-stop/"),
-    "rendez-vous/index.html": ("/rendez-vous/", "Prendre rendez-vous | Cristanini France", "Réservez 10 minutes en visio pour savoir si une machine Cristanini est adaptée à votre site.", RDV, None),
+    "rendez-vous/index.html": ("/rendez-vous/", "Prendre rendez-vous | Cristanini France", "Réservez 15 minutes en visio pour savoir si une machine Cristanini est adaptée à votre site.", RDV, None),
     "mentions-legales/index.html": ("/mentions-legales/", "Mentions légales | Cristanini France", "Mentions légales du site cristanini.fr.", LEGAL, None),
     "confidentialite/index.html": ("/confidentialite/", "Confidentialité | Cristanini France", "Politique de confidentialité de cristanini.fr.", PRIV, None),
 }
