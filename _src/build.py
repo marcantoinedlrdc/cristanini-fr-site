@@ -83,6 +83,7 @@ def page(path, title, desc, body, active=None):
 <div class="end"><span>© 2026 Cristanini S.p.A.</span><span>Ce site ne dépose aucun cookie.</span></div>
 </div></footer>
 <script src="/assets/site.js?v=1" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "01908de9718f4527952c4f5cf766cc30"}}'></script>
 </body>
 </html>
 """
@@ -369,7 +370,7 @@ PRIV = f"""
 <h1>Confidentialité</h1>
 <p>Mise à jour : 14 décembre 2026.</p>
 <h2>Ce site</h2>
-<p>Ce site ne dépose aucun cookie et n'utilise aucun outil de suivi publicitaire. Il ne comporte pas de formulaire. L'hébergeur (GitHub Pages) enregistre des journaux techniques, dont l'adresse IP, pour assurer la sécurité du service.</p>
+<p>Ce site ne dépose aucun cookie et n'utilise aucun outil de suivi publicitaire. Il ne comporte pas de formulaire. La mesure d'audience utilise Cloudflare Web Analytics, sans cookie ni identifiant personnel : elle compte les pages vues de façon agrégée. L'hébergeur (GitHub Pages) enregistre des journaux techniques, dont l'adresse IP, pour assurer la sécurité du service.</p>
 <p>Les vidéos sont hébergées par YouTube. Elles ne se chargent que si vous cliquez sur le bouton de lecture, en mode de confidentialité renforcée (youtube-nocookie.com).</p>
 <h2>Prise de rendez-vous et e-mails</h2>
 <p>Si vous réservez un créneau ou nous écrivez, nous utilisons votre nom, votre adresse e-mail professionnelle, votre fonction, votre organisation et le contenu de vos messages pour préparer et assurer l'échange, puis pour le suivi commercial de votre demande. La réservation peut passer par un service tiers de prise de rendez-vous (Microsoft Bookings ou Cal.com), qui traite ces données pour notre compte.</p>
