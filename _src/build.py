@@ -32,7 +32,7 @@ TODAY = "2026-12-14"
 DIRECTOR = "Marc-Antoine de la Rüe du Can"
 YOUTUBE = "https://www.youtube.com/@cristaninispa"
 CF_TOKEN = "01908de9718f4527952c4f5cf766cc30"
-CSS_V = 4
+CSS_V = 5
 
 BOOK = {
     "chassis-clean": "https://cal.com/cristanini/chassis-clean",
@@ -254,7 +254,7 @@ SAN_IMG = '<img src="/assets/img/mini-sanimatic-studio.webp" alt="Mini Sanimatic
 HOME = f"""
 <section class="hero">
 <figure class="pic fade" style="margin:0" aria-hidden="true">
-{img('fire-stop-bmfs-hero', '', True, ' style="object-position:58% 50%"')}
+{img('fire-stop-bmfs-intervention', '', True, ' style="object-position:0% 50%"')}
 {img('mini-sanimatic-bac-1100', '', False, ' style="object-position:30% 50%"')}
 {img('chassis-clean-sam300-passage', '', False)}
 </figure>
@@ -464,11 +464,11 @@ FS_FAQ, FS_FAQ_LD = faq([
 ])
 
 FS = f"""
-{hero('Fire Stop', "brouillard d'eau haute pression", 'Arrêter le feu dans les premières secondes, avec très peu d’eau.',
+{hero('Fire Stop', "brouillard d'eau haute pression", 'Arrêter le feu dans les premières secondes.',
       "Des unités mobiles de première intervention qui pulvérisent l'eau en microgouttelettes. Le foyer est refroidi et étouffé, sans poudre à nettoyer ensuite.",
       f'<a class="btn" href="{book_link("fire-stop")}">{book_label("fire-stop")}</a><a class="btn ghost" href="#marinas">Marinas</a><a class="btn ghost" href="#industrie">Industrie</a>',
       [('10 à 11 s', "feu de 5 L d'essence éteint (essai BMFS)"), ('1 L', "d'eau environ pour ce feu"), ('40 m', 'de flexible sur le Fire Stop 200/30')],
-      img('fire-stop-bmfs-essence', 'Essai usine Cristanini : un pompier met en route le BMFS face à un feu d’essence', True, ' style="object-position:30% 50%"'), 'Essai usine Cristanini, 2023')}
+      img('fire-stop-bmfs-intervention', 'Essai usine Cristanini : l’unité BMFS ouverte au premier plan, l’opérateur attaque un feu de bac au brouillard d’eau', True, ' style="object-position:0% 50%"'), 'Essai usine Cristanini, 2023')}
 
 <section class="band" id="marinas"><div class="wrap split">
 <div><p class="pname">Marinas et ports de plaisance</p>
