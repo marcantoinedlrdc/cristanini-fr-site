@@ -32,7 +32,7 @@ TODAY = "2026-12-14"
 DIRECTOR = "Marc-Antoine de la Rüe du Can"
 YOUTUBE = "https://www.youtube.com/@cristaninispa"
 CF_TOKEN = "01908de9718f4527952c4f5cf766cc30"
-CSS_V = 3
+CSS_V = 4
 
 BOOK = {
     "chassis-clean": "https://cal.com/cristanini/chassis-clean",
@@ -164,7 +164,7 @@ def page(path, title, desc, body, active=None, og="home", ld=(), robots=None):
 <div><b>Informations</b><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a><a href="https://www.cristanini.com/" rel="noopener">Site international</a><a href="{YOUTUBE}" rel="noopener">Vidéos YouTube</a></div>
 <div class="end"><span>© 2026 Cristanini S.p.A.</span><span>Ce site ne dépose aucun cookie.</span></div>
 </div></footer>
-<script src="/assets/site.js?v=1" defer></script>
+<script src="/assets/site.js?v=2" defer></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "{CF_TOKEN}"}}'></script>
 </body>
 </html>
@@ -227,10 +227,15 @@ def hero(name, sub, h1, lead, acts, facts, pic, cap=""):
 </section>"""
 
 
-def block(key, name, sub, h2, text, gains, image, alt, cls="", pos="50% 50%"):
+def block(key, name, sub, h2, text, gains, image, alt, cls="", pos="50% 50%", clip=None):
     g = "".join(f"<li>{x}</li>" for x in gains)
     style = f' style="object-position:{pos}"'
-    pic = raw_img(image, alt, extra=style) if image.startswith("/") else img(image, alt, extra=style, sizes="(max-width:900px) 100vw, 55vw")
+    if clip:  # boucle vidéo muette, lue comme un GIF (pas de son, pas de cookie)
+        poster = f"/assets/img/{image}-960.webp"
+        pic = (f'<video autoplay muted loop playsinline preload="metadata" poster="{poster}"{wh(poster)} aria-label="{alt}"{style}>'
+               f'<source src="/assets/video/{clip}.webm" type="video/webm"><source src="/assets/video/{clip}.mp4" type="video/mp4"></video>')
+    else:
+        pic = raw_img(image, alt, extra=style) if image.startswith("/") else img(image, alt, extra=style, sizes="(max-width:900px) 100vw, 55vw")
     return f"""<section class="pb {cls}" id="{key}-bloc">
 <a class="pb-pic" href="/{key}/" tabindex="-1" aria-hidden="true">{pic}</a>
 <div class="pb-txt">
@@ -249,19 +254,19 @@ SAN_IMG = '<img src="/assets/img/mini-sanimatic-studio.webp" alt="Mini Sanimatic
 HOME = f"""
 <section class="hero">
 <figure class="pic fade" style="margin:0" aria-hidden="true">
-{img('fire-stop-bmfs-essence', '', True, ' style="object-position:22% 50%"')}
+{img('fire-stop-bmfs-hero', '', True, ' style="object-position:58% 50%"')}
 {img('mini-sanimatic-bac-1100', '', False, ' style="object-position:30% 50%"')}
 {img('chassis-clean-sam300-passage', '', False)}
 </figure>
 <div class="txt">
-<h1>Le sale et le dangereux, confiés à la machine.</h1>
-<p class="lead">Laver le dessous des poids lourds, désinfecter les bacs à déchets, arrêter un départ de feu. Cristanini conçoit et fabrique les équipements qui font ces tâches à la place de vos équipes.</p>
+<h1>Le spécialiste de la haute pression pour l'industrie, la sécurité et les collectivités.</h1>
+<p class="lead">Eau chaude à très haute pression, brouillard d'eau, vapeur humide et sèche : c'est notre métier depuis 1972. Nos équipements lavent le dessous des poids lourds, désinfectent les bacs à déchets et arrêtent les départs de feu.</p>
 <div class="acts"><a class="btn" href="/rendez-vous/">Prendre rendez-vous</a><a class="btn ghost" href="#equipements">Voir les équipements</a></div>
 </div>
 <div class="proof"><ul>
 <li><b>Depuis 1972</b><span>conception et fabrication</span></li>
 <li><b>ISO 9001:2015</b><span>système qualité certifié</span></li>
-<li><b>9 pays</b><span>où travaillent des Mini Sanimatic</span></li>
+<li><b>75 pays</b><span>fabriqué en Italie, exporté dans le monde</span></li>
 </ul></div>
 </section>
 
@@ -269,18 +274,18 @@ HOME = f"""
 {block('chassis-clean', 'Chassis Clean', 'lavage sous châssis',
        'Plus personne sous le camion à la lance.',
        "Avant une inspection ou une réparation, le dessous d'un poids lourd doit être propre. Aujourd'hui, quelqu'un y passe du temps, dans la boue et la graisse. Avec Chassis Clean, le véhicule roule au pas au-dessus d'une rampe de buses haute pression posée au sol, et tout le dessous est lavé de l'avant à l'arrière.",
-       ["Aucun opérateur sous le véhicule", "Pas de fosse à creuser pour la version routière", "Version en fosse pour le matériel ferroviaire"],
+       ["Aucun opérateur sous le véhicule", "Pas besoin de fosse pour la version routière", "Version en fosse pour le matériel ferroviaire"],
        'chassis-clean-sam300-rampe', 'Rampe Chassis Clean : buses haute pression posées au sol, jets dirigés vers le haut', pos='35% 50%')}
 {block('mini-sanimatic', 'Mini Sanimatic', 'laveur de bacs à déchets',
        'Des bacs propres et désinfectés, lavés sur place.',
        "Un bac sale, ce sont des odeurs, des insectes et des réclamations. Le Mini Sanimatic soulève le bac, le lave et le désinfecte sur place, en 1 min 10 environ pour un bac de 1 100 L. Les eaux sales restent dans la cuve, et le porteur compact passe là où un gros laveur ne passe pas.",
        ["Lavage et désinfection en un seul passage", "Eaux de lavage récupérées, rien sur la chaussée", "Bacs roulants et conteneurs jusqu'à 1 100 L"],
-       '/assets/img/mini-sanimatic-conteneur-metal.webp', 'Mini Sanimatic soulevant un conteneur métallique à quatre roues pour le laver', 'alt flip', pos='50% 40%')}
+       'mini-sanimatic-vapeur', 'Mini Sanimatic : deux bacs retournés dans la cabine de lavage, sous le jet de vapeur', 'alt flip', pos='40% 50%')}
 {block('fire-stop', 'Fire Stop', "brouillard d'eau haute pression",
        "Arrêter un départ de feu avant qu'il ne devienne un incendie.",
-       "Tout se joue dans les premières secondes. Les unités Fire Stop projettent un brouillard d'eau haute pression qui refroidit et étouffe le foyer. En essai usine, un feu de 5 L d'essence est éteint en 10 à 11 secondes avec environ 1 L d'eau, sans poudre à nettoyer ensuite.",
-       ["BMFS sur batterie, au bout du ponton de la marina", "Fire Stop 200/30 et ses 40 m de flexible pour l'industrie", "Une seule personne suffit pour attaquer le feu"],
-       'fire-stop-bmfs-palette', 'Essai usine : l’unité BMFS sur batterie devant un feu de palettes', pos='30% 50%')}
+       "Tout se joue dans les premières secondes. Le brouillard d'eau haute pression refroidit et étouffe le foyer. En essai usine, 5 L d'essence en feu sont éteints en 10 à 11 secondes avec environ 1 L d'eau, sans poudre à nettoyer.",
+       ["BMFS sur batterie, jusqu'au bout du ponton", "Fire Stop 200/30 et 40 m de flexible pour l'industrie", "Une seule personne pour attaquer le feu"],
+       'fire-stop-bmfs-extinction', 'Essai usine : un opérateur éteint un feu de bac avec la lance brouillard d’eau du BMFS', pos='50% 50%', clip='fire-stop-bmfs-extinction')}
 </div>
 
 <section class="band dark"><div class="wrap">
@@ -304,7 +309,7 @@ HOME = f"""
 <section class="band steel"><div class="wrap split">
 <div><h2>Le fabricant, en direct.</h2>
 <p class="lead2">Cristanini conçoit et fabrique ses équipements depuis 1972. L'étude de votre site, la configuration et l'offre viennent directement de l'usine, sans intermédiaire de revente.</p>
-<ul class="chk"><li>Conception et fabrication sur un même site</li><li>Système qualité certifié ISO 9001:2015</li><li>Mini Sanimatic en service en Argentine, Colombie, Croatie, Grèce, Slovénie, Afrique du Sud, Suède, au Venezuela et en France</li></ul>
+<ul class="chk"><li>Conception et fabrication sur un même site</li><li>Système qualité certifié ISO 9001:2015</li><li>Équipements exportés dans 75 pays</li></ul>
 <a class="btn line" href="/rendez-vous/">Parler de votre projet</a></div>
 <figure>{img('mini-sanimatic-bac-1100', 'Démonstration du Mini Sanimatic devant l’usine Cristanini', sizes='(max-width:860px) 100vw, 55vw')}<figcaption class="cap">Devant l'usine Cristanini</figcaption></figure>
 </div></section>

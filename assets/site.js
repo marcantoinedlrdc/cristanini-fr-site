@@ -16,3 +16,14 @@
     });
   }
 }
+{
+  // Boucles vidéo muettes : pause hors écran, et arrêt si l'utilisateur limite les animations.
+  const vids = document.querySelectorAll('video[autoplay]');
+  const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for (const v of vids) {
+    if (still) { v.removeAttribute('autoplay'); v.pause(); continue; }
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(es => { for (const e of es) e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }).observe(v);
+    }
+  }
+}
