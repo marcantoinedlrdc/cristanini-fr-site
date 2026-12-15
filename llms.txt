@@ -1,8 +1,8 @@
-# Cristanini, contact France
+# Cristanini France
 
-> Site français du fabricant italien Cristanini S.p.A. (Rivoli Veronese, depuis 1972). Trois machines proposées en France : Chassis Clean (lavage sous châssis des poids lourds, bus et rames par passage au-dessus d'une rampe de buses), Mini Sanimatic (laveur de bacs à déchets sur porteur compact) et Fire Stop (première intervention incendie au brouillard d'eau haute pression). Contact commercial France : Marc-Antoine de la Rüe du Can, ma@cristanini.fr. Prise de rendez-vous : 15 minutes en visio.
+> Site français du fabricant Cristanini S.p.A. (Rivoli Veronese, Italie, depuis 1972). Trois équipements proposés en France : Chassis Clean (lavage sous châssis des poids lourds, bus et rames par passage au-dessus d'une rampe de buses), Mini Sanimatic (laveur de bacs à déchets sur porteur compact) et Fire Stop (première intervention incendie au brouillard d'eau haute pression). Direction commerciale France : ma@cristanini.fr. Prise de rendez-vous : 15 minutes en visio.
 
-## Machines
+## Équipements
 - [Chassis Clean](https://cristanini.fr/chassis-clean/) : lavage sous châssis par passage. Version routière : rampe de 5 buses haute pression à inclinaison réglable, posée au sol, le véhicule roule au pas au-dessus (même principe que la rampe SAM 300 de décontamination militaire). Version ferroviaire : système en fosse, la rame passe par-dessus. Alimentation par un groupe haute pression Cristanini.
 - [Mini Sanimatic](https://cristanini.fr/mini-sanimatic/) : laveur de bacs à déchets compact, environ 1 min 10 du sol au sol pour un bac de 1 100 L, cuve PEHD de 1 100 à 1 300 L d'environ 150 kg, modèles 50–80, 130 et 250.
 - [Fire Stop](https://cristanini.fr/fire-stop/) : BMFS sur batterie (90 bar, 10 m de flexible, 32 kg, feu de 5 L d'essence éteint en 10–11 s avec environ 1 L d'eau en essai usine) et Fire Stop 200/30 (180 bar, 12 L/min, 40 m de flexible).
